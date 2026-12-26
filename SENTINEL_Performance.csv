@@ -1,0 +1,3 @@
+Model,Precision %,Recall %,F1 Score %,Correct Detections,False Alarms,Missed Anomalies,True Negatives
+V1 - Isolation Forest,10.416666666666668,1.3315579227696404,2.3612750885478158,10,86,741,7609
+V2 - Local Outlier Factor,99.58847736625515,32.2237017310253,48.692152917505034,242,1,509,7694
